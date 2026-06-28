@@ -177,15 +177,15 @@ See `outputs/final_recommendation.md` for full analysis.
 ```
 regression_project/
 ├── data/
-│   └── business_regression_data.xlsx       # Original dataset
+│   └── business_regression_data.xlsx       
 ├── analysis/
-│   ├── regression_workbook.xlsx            # Full 7-sheet analysis workbook
-│   ├── model_comparison.md                 # Detailed model comparison
-│   └── residual_analysis.md               # Residual deep-dive
+│   ├── regression_workbook.xlsx            
+│   ├── model_comparison.md                 
+│   └── residual_analysis.md               
 ├── outputs/
-│   ├── regression_summary.xlsx            # Clean model comparison table
-│   ├── model_equations.md                 # All regression equations + explanations
-│   └── final_recommendation.md           # Business recommendation memo
+│   ├── regression_summary.xlsx           
+│   ├── model_equations.md                 
+│   └── final_recommendation.md          
 ├── screenshots/
 │   ├── simple_regression_output.png
 │   ├── multiple_regression_output.png
