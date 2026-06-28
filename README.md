@@ -172,24 +172,4 @@ See `outputs/final_recommendation.md` for full analysis.
 
 ---
 
-## File Structure
 
-```
-regression_project/
-├── data/
-│   └── business_regression_data.xlsx       
-├── analysis/
-│   ├── regression_workbook.xlsx            
-│   ├── model_comparison.md                 
-│   └── residual_analysis.md               
-├── outputs/
-│   ├── regression_summary.xlsx           
-│   ├── model_equations.md                 
-│   └── final_recommendation.md          
-├── screenshots/
-│   ├── simple_regression_output.png
-│   ├── multiple_regression_output.png
-│   ├── residuals_preview.png
-│   └── model_comparison_preview.png
-└── README.md
-```
